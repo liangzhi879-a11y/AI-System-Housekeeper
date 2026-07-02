@@ -1,0 +1,13 @@
+{
+    "ApiEndpoint": "https://api.minimaxi.com/v1",
+    "ApiKey": "",
+    "Model": "MiniMax-M3",
+    "AutoFixEnabled": true,
+    "DryRun": false,
+    "AllowedRisks": [ "LOW" ],
+    "CooldownSeconds": 600,
+    "FixTimeoutSec": 120,
+    "PollIntervalSec": 5,
+    "MaxCallsPerHour": 20,
+    "LogRetentionDays": 30
+}

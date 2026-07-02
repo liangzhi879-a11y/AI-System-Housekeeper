@@ -1,0 +1,29 @@
+# Runtime logs and state
+*.log
+logs/
+state/
+
+# Async loop marker files
+async-loop-*.running
+*.running
+
+# Local config (contains API key - use config.example.json as template)
+config.json
+
+# Test results
+tests/results/
+
+# Temporary files
+*.tmp
+*.bak
+*.cache
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~
